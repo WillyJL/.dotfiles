@@ -7,34 +7,76 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "search": {
+        "button": false
+    },
+    "status_bar": {
+        "show_active_file": true,
+        "line_endings_button": true,
+        "active_encoding_button": "enabled",
+        "active_language_button": true
+    },
+    "use_smartcase_search": false,
+    "diagnostics": {
+        "inline": {
+            "min_column": 0,
+            "padding": 7,
+            "enabled": true
+        }
+    },
+    "completion_menu_scrollbar": "auto",
+    "completion_menu_item_kind": "symbol",
+    "auto_signature_help": true,
+    "cursor_animation": {
+        "enabled": true
+    },
+    "session": {
+        "trust_all_worktrees": true
+    },
+    "default_open_behavior": "new_window",
+    "debugger": {
+        "dock": "left",
+    },
+    "edit_predictions": {
+        "button": false,
+    },
     "expand_excerpt_lines": 20,
     "excerpt_context_lines": 10,
     "agent_servers": {
         "claude-acp": {
-            "type": "registry"
-        }
+            "type": "registry",
+        },
     },
     "cli_default_open_behavior": "existing_window",
     "diff_view_style": "split",
     "agent": {
+        "max_content_width": 850.0,
+        "default_width": 850.0,
+        "flexible": false,
+        "thinking_display": "preview",
+        "expand_terminal_card": false,
+        "play_sound_when_agent_done": "never",
+        "enable_feedback": false,
         "show_turn_stats": true,
         "use_modifier_to_send": false,
         "threads_sidebar": {
             "auto_open": false,
-            "position": "right"
+            "position": "right",
         },
         "dock": "right",
         "favorite_models": [],
         "model_parameters": [],
     },
     "outline_panel": {
+        "multi_buffer_hide_symbols": false,
+        "button": true,
         "dock": "left",
         "git_status": true,
     },
     "show_wrap_guides": false,
     "auto_indent_on_paste": false,
     "cursor_shape": "bar",
-    "rounded_selection": false,
+    "rounded_selection": true,
     "buffer_line_height": {
         "custom": 1.4,
     },
@@ -46,6 +88,12 @@
         "button": false,
     },
     "git": {
+        "commit_view": {
+            "expand_description": true
+        },
+        "auto_fetch": {
+            "enabled": true
+        },
         "path_style": "file_path_first",
         "hunk_style": "staged_hollow",
         "inline_blame": {
@@ -63,6 +111,9 @@
         "Markdown": {
             "format_on_save": "off",
         },
+        "TOML": {
+            "format_on_save": "off",
+        },
         "JSON": {
             "tab_size": 4,
             "formatter": "prettier",
@@ -77,6 +128,8 @@
     },
     "format_on_save": "on",
     "terminal": {
+        "show_count_badge": false,
+        "starts_open": true,
         "blinking": "terminal_controlled",
         "toolbar": {
             "breadcrumbs": false,
@@ -89,13 +142,14 @@
         },
     },
     "project_panel": {
+        "button": true,
         "dock": "left",
         "git_status": true,
         "auto_open": {
             "on_drop": false,
             "on_paste": false,
         },
-        "hide_root": false,
+        "hide_root": true,
         "entry_spacing": "standard",
         "default_width": 300.0,
     },
@@ -111,6 +165,8 @@
         "git_status": true,
     },
     "title_bar": {
+        "show_project_items": true,
+        "show_worktree_name": false,
         "show_branch_status_icon": true,
         "show_menus": false,
     },
@@ -118,22 +174,27 @@
     "indent_guides": {
         "background_coloring": "indent_aware",
         "coloring": "indent_aware",
-        "active_line_width": 1,
+        "active_line_width": 2,
         "line_width": 1,
     },
-    "soft_wrap": "none",
+    "soft_wrap": "editor_width",
     "git_panel": {
+        "show_count_badge": false,
+        "commit_editor": "expanded",
+        "entry_primary_click_action": "project_diff",
+        "file_icons": true,
         "group_by": "staging",
         "dock": "left",
         "tree_view": true,
         "collapse_untracked_diff": false,
-        "status_style": "icon",
+        "status_style": "label_color",
         "button": true,
         "sort_by_path": false,
     },
     "minimap": {
-        "display_in": "all_editors",
-        "show": "never",
+        "thumb": "always",
+        "display_in": "active_editor",
+        "show": "auto",
     },
     "gutter": {
         "line_numbers": true,
