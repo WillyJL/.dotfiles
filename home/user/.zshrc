@@ -71,6 +71,11 @@ alias pyreq="python -m pip install -U -r requirements.txt"
 # Tio connect newest serial device
 alias tio-last='tio $(/bin/ls -t /dev/serial/by-id/*)'
 
+# Zed alias
+if ! which zed 2>&1 >/dev/null; then
+    alias zed='zeditor'
+fi
+
 # Arch linux stuff
 if [ "$(grep -e '^ID=' /etc/os-release | cut -d '=' -f 2)" = "arch" ] ; then
 
